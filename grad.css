@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collard Tickets</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: black;
+            color: white;
+        }
+        .content {
+            padding: 20px;
+        }
+        h1, h2 {
+            margin: 10px 0;
+        }
+        .invitation-number {
+            color: #E5505F;
+        }
+                .get-directions {
+            background-color: #E5505F;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .get-directions:hover {
+            background-color: #c13c47;
+        }
+        .qr-code {
+            margin: 20px 0;
+            width: 80%;
+            max-width: 200px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .header img {
+            width: 100px;
+            margin-right: auto;
+        }
+        @media (max-width: 600px) {
+            .header img {
+                width: 80px;
+            }
+            .get-directions {
+                padding: 8px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="header">
+            <img src="logo.png" alt="Collard Tickets">
+        </div>
+        <h1>Undergraduate Commencement 2025</h1>
+        <h2>Cairo Opera House</h2>
+        <p>Invitation <span class="invitation-number">#1058793</span></p>
+        <img src="qrcode.png" alt="QR Code" class="qr-code">
+        <br>
+        <a href="https://google.com/maps/dir/Cairo+Opera+House,+Gezira+Street,+Zamalek/Gezira+St,+Zamalek,+Cairo+Governorate+4270020/@30.0423356,31.1412668,12z/data=!4m13!4m12!1m5!1m1!1s0x1458411b18beb2fb:0x4bb773a7745b4aba!2m2!1d31.2236682!2d30.0423613!1m5!1m1!1s0x1458411b18beb2fb:0x4bb773a7745b4aba!2m2!1d31.2236682!2d30.0423613?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" class="get-directions" target="_blank">Get Directions</a>
+    </div>
+</body>
+</html>

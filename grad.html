@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Collard Tickets</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black; /* Black background */
+    color: white;
+    text-align: center;
+  }
+  .content {
+    padding: 20px;
+  }
+  h1, h2 {
+    margin: 10px 0;
+  }
+  .invitation-number {
+    color: #E5505F;
+  }
+  /* Style for the button without border */
+  .get-directions {
+    background-color: black; /* Black background for button */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  /* Hover effect for button */
+  .get-directions:hover {
+    background-color: #E5505F; /* Pink background on hover */
+    color: black;
+  }
+  /* Style for QR code image */
+  .qr-code {
+    margin: 20px 0;
+    width: 80%;
+    max-width: 200px;
+  }
+  /* Make logo smaller on mobile devices */
+  @media(max-width: 600px){
+    .logo-img {
+      width: 80px;
+    }
+  }
+  /* Style for header layout with logo on left */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+  }
+  .header img {
+    width: 100px;
+    margin-right: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="content">
+  <!-- Logo aligned on left -->
+  <div class="header">
+    <img src="logo.png" alt="Collard Tickets" class="logo-img" />
+  </div>
+  <h1>Undergraduate Commencement 2025</h1>
+  <h2>Cairo Opera House</h2>
+  <p>Invitation <span class="invitation-number">#1058793</span></p>
+  
+  <!-- Get Directions button before QR code -->
+  <a href="https://google.com/maps/dir/Cairo+Opera+House,+Gezira+Street,+Zamalek/Gezira+St,+Zamalek,+Cairo+Governorate+4270020/@30.0423356,31.1412668,12z/data=!4m13!4m12!1m5!1m1!1s0x1458411b18beb2fb:0x4bb773a7745b4aba!2m2!1d31.2236682!2d30.0423613!1m5!1m1!1s0x1458411b18beb2fb:0x4bb773a7745b4aba!2m2!1d31.2236682!2d30.0423613?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" class="get-directions" target="_blank">Get Directions</a>
+  
+  <!-- QR code image -->
+  <div>
+    <img src="qrcode.png" alt="QR Code" class="qr-code" />
+  </div>
+</div>
+</body>
+</html>
